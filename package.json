@@ -1,14 +1,14 @@
 {
   "name": "employee-backend",
   "version": "1.0.0",
-  "description": "Simple Employee Management System Backend",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
   },
   "dependencies": {
-    "dotenv": "^16.3.1",
     "express": "^4.18.2",
-    "mongoose": "^7.6.0"
+    "mongoose": "^7.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.0"
   }
 }
